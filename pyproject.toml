@@ -1,0 +1,42 @@
+[project]
+name = "ibus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abay Artykbayev", email = "abay.artykbayev@de.bosch.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dash>=4.1.0",
+    "einops>=0.8.1",
+    "h5py>=3.14.0",
+    "ipywidgets>=8.1.7",
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.6",
+    "netron>=8.7.5",
+    "notebook>=7.4.5",
+    "numba>=0.61.2",
+    "onnx>=1.19.1",
+    "onnxruntime>=1.23.2",
+    "onnxsim>=0.4.36",
+    "pandas>=2.3.2",
+    "scienceplots>=2.2.0",
+    "scikit-learn>=1.7.1",
+    "scipy>=1.16.1",
+    "tabulate>=0.10.0",
+    "torch>=2.8.0",
+    "torchaudio>=2.8.0",
+    "torchvision>=0.23.0",
+    "tqdm>=4.67.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.ruff.lint]
+ignore = ["F401", "E722"]

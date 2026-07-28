@@ -1,0 +1,43 @@
+# Description: Configuration file for the Regularised Evolution strategy on the Chesseract dataset.
+seed: 0
+
+dataset: "chesseract"
+load_in_gpu: True
+num_classes: 3
+channels: 12
+image_size:
+  - 18
+  - 18
+input_mode: "im"
+
+score: "xe"
+epochs: 8
+patience: 8
+test_epochs: 64
+batch_size: 256
+hpo_runs: 1
+lr: 0.04
+momentum: 0.9
+weight_decay: 0.0003
+
+max_param_count: 3.e+7
+use_prior_blocks: False
+num_iter_sampling: 800
+num_iter_mutation: 200
+module_probs:
+  branching_module: 0.1
+  norm_module: 0.1
+  repeat_module: 0.1
+  routing_module: 0.2
+  sequential_module: 0.3
+  shape_restoring_module: 0.1
+  skip_module: 0.1
+
+search_strategy: "re"
+fitness_fn: "val_accuracy"
+history_size: 1000
+population_size: 100
+tournament_sample_size: 10
+continue_search: True
+
+log: True
